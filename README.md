@@ -63,7 +63,7 @@ Ikuti langkah ini untuk menjalankan aplikasi di komputer lokal Anda (tujuan pemb
 
 1.  **Clone Repositori**
     ```bash
-    git clone [https://github.com/AndreaB54/Sistem_Manajemen_Laporan_BMKG.git](https://github.com/AndreaB54/Sistem_Manajemen_Laporan_BMKG.git)
+    git clone [https://github.com/AndreaB54/SIMPels.git](https://github.com/AndreaB54/SIMPels.git)
     cd Sistem_Manajemen_Laporan_BMKG
     ```
 
